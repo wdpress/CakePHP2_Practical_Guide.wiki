@@ -1,1 +1,0 @@
-Welcome to the CakePHP2_Practical_Guide wiki!
