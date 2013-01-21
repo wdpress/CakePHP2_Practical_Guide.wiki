@@ -1,6 +1,15 @@
 ## 『CakePHP2実践入門』正誤表
 本書の以下の部分に誤りがありました。ここに訂正するとともに，ご迷惑をおかけしたことを深くお詫び申し上げます。
 
+### P.108 リスト5.32 23行目
+誤
+
+    'Friend.first_name' => $check['Friend']['last_name']
+
+正
+
+    'Friend.first_name' => $check['first_name']
+
 ### P.278 ソースコード
 誤
 
@@ -9,3 +18,4 @@
 正
 
     class ActionUserIndex extends AppModel {
+
