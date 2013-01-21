@@ -10,6 +10,15 @@
 
     'Friend.first_name' => $check['first_name']
 
+### P.130 リスト6.5 4行目
+誤
+
+    あなたの購入履歴:<?php count($hoge_data); ?>件
+
+正
+
+    あなたの購入履歴:<?php echo count($hoge_data); ?>件
+
 ### P.278 ソースコード
 誤
 
