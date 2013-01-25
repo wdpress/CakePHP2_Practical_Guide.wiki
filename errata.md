@@ -19,6 +19,16 @@
 
     あなたの購入履歴:<?php echo count($hoge_data); ?>件
 
+### P.136 表6.4 4行目 labelのオプション
+誤
+
+    string $name, array $options
+
+正
+
+    string $fieldName, string $text, array $options
+
+
 ### P.278 ソースコード
 誤
 
