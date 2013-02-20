@@ -42,6 +42,15 @@
 
 ## 初版第1～2刷をお持ちの方
 
+### P.196 11行目
+誤
+
+    Console/cake Migrations.migration all
+
+正
+
+    Console/cake Migrations.migration run all
+
 ### P.261 2行目
 誤
 
