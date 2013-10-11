@@ -42,6 +42,16 @@
 
 ## 初版第1～2刷をお持ちの方
 
+### P.143 リスト6.14
+誤
+
+    // app/webroot/css/task.css
+
+正
+
+    /* app/webroot/css/task.css */
+
+
 ### P.196 11行目
 誤
 
