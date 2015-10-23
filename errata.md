@@ -40,7 +40,7 @@
 
     class ActionUserIndex extends AppModel {
 
-## 初版第1～2刷をお持ちの方
+## 初版第1～2刷をお持ちの方（第3刷で修正済み）
 
 ### P.xi 目次
 誤
@@ -88,3 +88,14 @@
 正
 
     以後に続く<script>タグが
+
+## 初版第1～3刷をお持ちの方
+
+### P.127 リスト6.1
+誤
+
+    $this->ext = 'html';
+
+正
+
+    $this->ext = '.html';
